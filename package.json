@@ -1,0 +1,22 @@
+{
+  "name": "mern-azure-deployment",
+  "version": "1.0.0",
+  "description": "Application MERN (MongoDB, Express, React, Node) deployable sur Azure",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "npm install --prefix client && npm run build --prefix client"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mern", "mongodb", "express", "react", "node", "azure", "gomycode"],
+  "author": "bellaange000",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "mongoose": "^8.24.14"
+  }
+}
